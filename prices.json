@@ -1,0 +1,5 @@
+{
+  "start":  { "price": 21.8, "unit": "liter", "currency": "EUR" },
+  "main":   { "price": 21.5, "unit": "liter", "currency": "EUR" },
+  "finish": { "price": 23.9, "unit": "liter", "currency": "EUR" }
+}
